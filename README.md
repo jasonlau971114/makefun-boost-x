@@ -1,8 +1,8 @@
 # Two replies to @makefunai
 
-[![Competition](https://make.fun/badge/boost-x-daily-20261215-2000.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000)
-[![Rank](https://make.fun/badge/boost-x-daily-20261215-2000/Evil-DrPork/boost-x-daily-20261215-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000)
-[![Reward](https://make.fun/badge/boost-x-daily-20261215-2000/Evil-DrPork/boost-x-daily-20261215-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000)
+[![make.fun](https://make.fun/badge/boost-x-daily-20261215-2000.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261215-2000/jasonlau971114/makefun-boost-x/rank.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000/leaderboard)
+[![reward](https://make.fun/badge/boost-x-daily-20261215-2000/jasonlau971114/makefun-boost-x/reward.svg)](https://make.fun/bounty/boost-x-daily-20261215-2000)
 
 [POSTS.json](POSTS.json) lists the two replies in this entry for the
 [December 15 make.fun X competition](https://make.fun/bounty/boost-x-daily-20261215-2000).
